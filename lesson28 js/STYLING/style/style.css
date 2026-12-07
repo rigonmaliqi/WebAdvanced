@@ -1,0 +1,12 @@
+.test{
+    font-size: 20px;
+    padding: 20px;
+    background:lightblue;
+    color: lightgrey;
+    margin-top: 20px;
+    transition:1s ease;
+    text-align: center;
+}
+.test{
+    display: block;
+}
