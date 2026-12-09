@@ -1,0 +1,26 @@
+.circlediv {
+  width: 100px;
+  height: 100px;
+  background-color: #3498db;
+  border-radius: 50%;
+  margin-top: 20px;
+}
+
+
+.trianglediv {
+  width: 0;
+  height: 0;
+  border-left: 50px solid transparent;
+  border-right: 50px solid transparent;
+  border-bottom: 85px solid #3498db;
+  margin-top: 20px;
+}
+
+
+.squarediv {
+  width: 100px;
+  height: 100px;
+  background-color: #3498db;
+  margin-top: 20px;
+}
+
