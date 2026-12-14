@@ -1,12 +1,13 @@
-function showSquare() {
-  document.getElementById("squarediv")
-  display = "block";
+var circlediv = document.getElementById('circle')
+var squarediv = document.getElementById('square')
+var trianglediv = document.getElementById('triangle')
+
+circle.onclick function(){
+    
 }
-function showcircle() {
-  document.getElementById("circlediv")
-  display = "block";
+triangle.onclick function(){
+
 }
-function showtriangle() {
-  document.getElementById("trianglediv")
-  display = "block";
+square.onclick function(){
+    
 }
